@@ -2,6 +2,10 @@
 
 A high-performance commercial B2B website, product catalog, technical documentation hub, and insights platform built with **Astro 7**, **Tailwind CSS v4**, **Preline UI**, **GSAP**, **Lenis**, and **Starlight Docs**—customized and deployed by **Muhammad Hashim** ([hashim.me.uk](https://hashim.me.uk/)).
 
+![ForgeCraft Industrial Preview](./screenshots/preview.png)
+
+![ForgeCraft Products Catalog](./screenshots/products.png)
+
 ## Highlights
 - **Commercial Landing Experience:** Floating glass navigation, high-contrast dark & light mode, GSAP entrance motion, and Lenis smooth scrolling.
 - **Full Product Catalog & Technical Specs:** Multi-tabbed product pages with specification tables, blueprint views, and inquiry CTAs.
